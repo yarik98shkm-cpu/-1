@@ -1,0 +1,305 @@
+*{
+    padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body{
+    background: linear-gradient(45deg,#62b3fa,#76d3c3,#799ce9);
+    background-size: 200% 200%;
+    background-attachment: fixed;
+    animation: gradientMove 10s ease infinite;
+}
+@keyframes gradientMove {
+    0%{
+        background-position: 0% 50%;
+    }
+    50%{
+        background-position:100% 50% ;
+    }
+    100%{
+        background-position: 0% 50%;
+    }
+}
+.box{
+    width: 1200px;
+    height: 1500px;
+
+    margin: 0 auto;
+}
+nav{
+    width: 1200px;
+    height: 70px;
+    background: white;
+    border-radius: 30px;
+    text-align: center;
+    margin: 0 auto;
+
+}
+.box5{
+    width: 50px;
+    height: 50px;
+    float: left;
+}
+.box55 h3{
+    float: left;
+    line-height: 70px;
+}
+nav img{
+    width: 40px;
+    height: 40px;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+.oo{
+    width: 1200px;
+    height: 500px;
+    background: white;
+    margin: 0 auto;
+    border-radius: 20px;
+    margin-top: 30px;
+}
+a{
+    display: block;
+   padding: 5px 10px;
+    height: 27px;
+    border: 1px solid black;
+    text-decoration: none;
+    color: black;
+    font-size: 16px;
+    float: right;
+    border-radius: 20px;
+    margin-left: 10px;
+    text-align: center;
+    margin-top: 15px;
+    margin-right: 10px;
+}
+h2{
+    margin-left: 1px;
+}
+h1{
+    margin-left: 10px;
+}
+.gg{
+    color: blue;
+    border: 1px solid black;
+    background: rgb(131, 193, 250) ;
+}
+.ee{
+    width: 800px;
+    height: 90px;
+    background: rgb(227, 227, 251);
+    border-radius: 10px;
+    margin-top: 10px;
+    margin-left: 10px;
+    padding-top: 5px;
+    padding-left: 5px;
+    float: left;
+}
+h3{
+    margin-top: 5px;
+    margin-left: 10px;
+    color: rgb(71, 71, 253);
+}
+.er{
+    font-size: 30px;
+    margin-top: 20px;
+    margin-left: 10px;
+}
+.ppp{
+    width: 820px;
+    height: 400px;
+
+    float: left;
+}
+.jk{
+    width: 350px;
+    height: 400px;
+    background: black;
+    float: right;
+    margin-right: 20px;
+}
+.oppo{
+    width: 380px;
+    height: 150px;
+    background: palevioletred;
+    margin-left: 10px;
+    border-radius: 10px;
+    float: left;
+    margin-top: 20px;
+}
+.oppo1{
+    
+    width: 380px;
+    height: 150px;
+    background: rgb(160, 255, 157);
+    margin-left: 40px;
+    border-radius: 10px;
+  float: left;
+  margin-top: 20px;
+}
+.ok{
+    margin-left: 10px;
+}
+.gg{
+    color: blue;
+    border: 1px solid black;
+    background: rgb(131, 193, 250) ;
+}
+/* Плавність для всіх елементів */
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    transition: 0.3s ease;
+}
+
+/* Контейнер */
+.box{
+    width: 1200px;
+    min-height: 1500px;
+    margin: 0 auto;
+}
+
+/* Навігація */
+nav{
+    width: 1200px;
+    height: 70px;
+    background: rgba(255,255,255,0.95);
+    border-radius: 25px;
+    margin: 20px auto;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+/* Кнопки меню */
+a{
+    display: block;
+    padding: 8px 18px;
+    text-decoration: none;
+    color: #222;
+    float: right;
+    margin-top: 15px;
+    margin-right: 10px;
+    border-radius: 25px;
+    border: 2px solid transparent;
+    font-weight: bold;
+}
+
+a:hover{
+    background: linear-gradient(45deg,#4facfe,#00f2fe);
+    color: white;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.25);
+}
+
+/* Активна сторінка */
+.gg{
+    background: linear-gradient(45deg,#4facfe,#00c6ff);
+    color: white;
+}
+
+/* Заголовок */
+h2{
+    text-align: center;
+    color: white;
+    margin-top: 20px;
+    font-size: 38px;
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.3);
+}
+
+/* Основні блоки */
+.oo{
+    width: 1200px;
+    height: 500px;
+    background: rgba(255,255,255,0.95);
+    margin: 30px auto;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+.oo:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+}
+
+/* Емодзі */
+
+
+/* Сині картки */
+.ee{
+    width: 800px;
+    height: 90px;
+    background: #eef4ff;
+    border-left: 5px solid #4facfe;
+    border-radius: 12px;
+    margin-top: 10px;
+    margin-left: 10px;
+    padding: 10px;
+    float: left;
+}
+
+.ee:hover{
+    transform: scale(1.03);
+    background: #dcecff;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* Блок ознак */
+.oppo{
+    width: 380px;
+    height: 150px;
+    background: linear-gradient(135deg,#ff758c,#ff7eb3);
+    color: white;
+    border-radius: 15px;
+    float: left;
+    margin-top: 20px;
+    margin-left: 10px;
+    padding: 10px;
+}
+
+.oppo:hover{
+    transform: rotate(-2deg) scale(1.05);
+}
+
+/* Блок захисту */
+.oppo1{
+    width: 380px;
+    height: 150px;
+    background: linear-gradient(135deg,#43e97b,#38f9d7);
+    border-radius: 15px;
+    float: left;
+    margin-top: 20px;
+    margin-left: 40px;
+    padding: 10px;
+}
+
+.oppo1:hover{
+    transform: rotate(2deg) scale(1.05);
+}
+
+/* Відео */
+.jk{
+    width: 350px;
+    height: 400px;
+    background: #111;
+    float: right;
+    margin-right: 20px;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+.jk:hover{
+    transform: scale(1.03);
+}
+
+/* Заголовки */
+h1{
+    margin-left: 15px;
+    color: #333;
+}
+
+h3{
+    color: #1e63ff;
+    margin-bottom: 5px;
+}
+
